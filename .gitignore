@@ -1,0 +1,7 @@
+# Build artifacts
+tb_kalman
+
+# Temporary files
+*.o
+*.swp
+.DS_Store
